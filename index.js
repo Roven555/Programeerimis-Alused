@@ -1,18 +1,28 @@
-// constructor = special method for defining the properties and methods of objects //
+// class, class on edasi ehitatud konstruktorist, konstruktor oli lihtne, class ehitati edasi, saab rohkem tegevusi teha //
 
+class Product{
+    constructor(name, price){
+        this.name = name;
+        this.price = price;
+    }
 
-function Car(make, model, year, color){
-    this.make = make,
-    this.model = model,
-    this.year = year,
-    this.color = color
-    this.drive = function(){console.log(`You drive the ${this.model}`)}
+    displayProduct (){
+        console.log(`Product: ${this.name}`);
+        console.log(`Price: $${this.price.toFixed(2)}`);
+    }
+
+    calculateTotal(salesTax){
+        return this.price + (this.price * salesTax);
+    }
+
 }
+const salesTax = 0.05;
 
-const car1 = new Car("Ford", "Mustang", 2024, "red");
-const car2 = new Car("Chevrolet", "Camaro", 2025, "blue");
-const car3= new Car("Dodge","Charger", " 2026", "silver");
+const product1 = new Product("Shirt", 19.99);
+const product2 = new Product("Pants", 22.50);
+const product3 = new Product("Underwear", 100.00);
 
-car1.drive();
-car2.drive();
-car3.drive();
+product3.displayProduct();
+
+const total = product3.calculateTotal(salesTax);
+console.log(`Total price (with tax): $${total.toFixed(2)}`)
