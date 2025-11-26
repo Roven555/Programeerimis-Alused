@@ -1,62 +1,18 @@
-/*
-function hello(){
-    console.log("Hello")
+// constructor = special method for defining the properties and methods of objects //
+
+
+function Car(make, model, year, color){
+    this.make = make,
+    this.model = model,
+    this.year = year,
+    this.color = color
+    this.drive = function(){console.log(`You drive the ${this.model}`)}
 }
 
+const car1 = new Car("Ford", "Mustang", 2024, "red");
+const car2 = new Car("Chevrolet", "Camaro", 2025, "blue");
+const car3= new Car("Dodge","Charger", " 2026", "silver");
 
-
-setTimeout(function(){
-    console.log("hello");
-}, 3000);
-*/
-
-const { useCallback } = require("react");
-
-/*
-const numbers = [1, 2, 3, 4, 5, 6];
-const squares = numbers.map(square);
-
-console.log(squares);
-
-function square(element){
-    return Math.pow(element, 2);
-}
-  */  
-
-/*
-const numbers = [1, 2, 3, 4, 5, 6];
-const squares = numbers.map(function(element){
-    return Math.pow(element, 2);
-
-});
-const cubes = numbers.map(function cube (element){
-    return Math.pow(element, 3);
-});
-
-console.log(squares);
-
-function square(element){
-    return Math.pow(element, 2);
-}
-*/
-
-
-
-
-/*
-const hello = (name, age) => {console.log(`Hello ${name}`);
-                         console.log(`You are ${age} years old`)}
-
-
-hello("Bro, 25");
-*/
-
-/*
-setTimeout(useCallback, 3000);
-
-function hello(){
-    console.log("Hello")
-}
-    */
-
-setTimeout
+car1.drive();
+car2.drive();
+car3.drive();
