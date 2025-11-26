@@ -1,39 +1,32 @@
 
-/*
-class MathUtil{
-    static PI = 3.14159;
 
-    static getDiameter(radius){
-        return radius * 2;
+class Animal{
+    alive = true;
+
+    eat(){
+        console.log(`This ${this.name} is eating`);
     }
-    static getCircumference(radius){
-        return 2 * this.PI * radius;
-    }
-    static getArea(radius){
-        return this.PI * radius * radius;
+    sleep(){
+        console.log(`This ${this.name} is sleeping`);
     }
 }
-
-
-console.log(MathUtil.PI);
-console.log(MathUtil.getDiameter(10));
-console.log(MathUtil.getCircumference(10));
-console.log(MathUtil.getArea(10));
-*/
-
-
-/*
-class User{
-    static userCount = 0;
-
-    constructor(username){
-        this.username = username;
-        User.userCount++;
-    }
+class Rabbit extends Animal {
+    name = "rabbit";
 }
-const user1 = new User("Spongebob");
-const user2 = new User("Patrick");
+class Fish extends Animal{
+    name = "fish";
+}
+class Hawk extends Animal {
+    name = "hawk";
+}
 
-console.log(user1.username);
-console.log(User.userCount)
-*/
+const rabbit = new Rabbit();
+const fish = new Fish ();
+const hawk = new Hawk();
+
+
+
+
+console.log(rabbit.alive)
+rabbit.eat();
+rabbit.sleep();
