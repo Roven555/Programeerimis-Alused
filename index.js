@@ -1,28 +1,39 @@
-// class, class on edasi ehitatud konstruktorist, konstruktor oli lihtne, class ehitati edasi, saab rohkem tegevusi teha //
 
-class Product{
-    constructor(name, price){
-        this.name = name;
-        this.price = price;
+/*
+class MathUtil{
+    static PI = 3.14159;
+
+    static getDiameter(radius){
+        return radius * 2;
     }
-
-    displayProduct (){
-        console.log(`Product: ${this.name}`);
-        console.log(`Price: $${this.price.toFixed(2)}`);
+    static getCircumference(radius){
+        return 2 * this.PI * radius;
     }
-
-    calculateTotal(salesTax){
-        return this.price + (this.price * salesTax);
+    static getArea(radius){
+        return this.PI * radius * radius;
     }
-
 }
-const salesTax = 0.05;
 
-const product1 = new Product("Shirt", 19.99);
-const product2 = new Product("Pants", 22.50);
-const product3 = new Product("Underwear", 100.00);
 
-product3.displayProduct();
+console.log(MathUtil.PI);
+console.log(MathUtil.getDiameter(10));
+console.log(MathUtil.getCircumference(10));
+console.log(MathUtil.getArea(10));
+*/
 
-const total = product3.calculateTotal(salesTax);
-console.log(`Total price (with tax): $${total.toFixed(2)}`)
+
+/*
+class User{
+    static userCount = 0;
+
+    constructor(username){
+        this.username = username;
+        User.userCount++;
+    }
+}
+const user1 = new User("Spongebob");
+const user2 = new User("Patrick");
+
+console.log(user1.username);
+console.log(User.userCount)
+*/
