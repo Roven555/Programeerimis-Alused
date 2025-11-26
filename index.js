@@ -1,32 +1,46 @@
 
 
 class Animal{
-    alive = true;
+    
+constructor(name, age){
 
-    eat(){
-        console.log(`This ${this.name} is eating`);
-    }
-    sleep(){
-        console.log(`This ${this.name} is sleeping`);
-    }
+
+}
+
 }
 class Rabbit extends Animal {
-    name = "rabbit";
+    
+constructor(name, age, runSpeed){
+    super();
+this.name = name;
+this.age = age;
+this.swimSpeed = runSpeed;
+
+}
+
 }
 class Fish extends Animal{
-    name = "fish";
+    constructor(name, age, swimSpeed){
+        super();
+this.name = name;
+this.age = age;
+this.swimSpeed = swimSpeed;
+}
+
 }
 class Hawk extends Animal {
-    name = "hawk";
+
+    constructor(name, age, flySpeed){
+        super();
+this.name = name;
+this.age = age;
+this.swimSpeed = flySpeed;
+
 }
 
-const rabbit = new Rabbit();
-const fish = new Fish ();
-const hawk = new Hawk();
+}
 
 
-
-
-console.log(rabbit.alive)
-rabbit.eat();
-rabbit.sleep();
+const rabbit = new Rabbit("rabbit", 1, 25);
+const fish = new Fish("fish", 2, 12);
+const hawk = new Hawk("hawk", 3, 50);
