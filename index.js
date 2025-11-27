@@ -1,23 +1,16 @@
-// destructuring extract values from arrays and objects, then assign them to variables in a convenitent way
+const fruits = [{name: "apple", color: "red", calories: 95},
+                {name: "orange", color: "orange", calories: 45},
+                {name: "banana", color: "yellow", calories: 55},
+                {name: "coconut", color: "white", calories: 55},
+                {name: "pineapple", color: "yellow", calories: 25}];
 
+console.log(fruits);
 
+// forEach //
+/*
+fruits.forEach(fruit => console.log(fruit.name))
+*/
 
-const person1 = {
-    firstName: "Spongebob",
-    lastName: "SquarePants",
-    age: 30,
-    job: "Fry Cook",
-}
+const fruitNames = fruits.map(fruit => fruit.name);
 
-const person2 = {
-    firstName: "Patrick",
-    lastName: "Star",
-    age: 34,
- }
-
- const {firstName, lastName, age, job} = person1;
-
- console.log(firstName);
- console.log(lastName);
- console.log(age);
- console.log(job);
+console.log(fruitNames) 
