@@ -1,82 +1,23 @@
-// getter = special method that makes a propert readable
-// setter = special method that makes a property writeable
-
-// validate and modify  a value when reading/writing a property
-
-/*
-class Rectangle{
-
-    constructor(width, height){
-        this.width = width;
-        this.height = height;
-    }
-
-    set width(newWidth){
-        if(newWidth > 0){
-            this._width = newWidth;
-        }
-        else{
-            console.error("Width must be a positive number");
-        }
-    }
-
-      set height(newHeight){
-        if(newHeight > 0){
-            this._height = newWidth;
-        }
-        else{
-            console.error("Height  must be a positive number");
-        }
-    }
+// destructuring extract values from arrays and objects, then assign them to variables in a convenitent way
 
 
+
+const person1 = {
+    firstName: "Spongebob",
+    lastName: "SquarePants",
+    age: 30,
+    job: "Fry Cook",
 }
 
-const rectangle = new Rectangle(-1000000, "pizza");
+const person2 = {
+    firstName: "Patrick",
+    lastName: "Star",
+    age: 34,
+ }
 
-console.log(rectangle.width);
-console.log(rectangle.height);
-*/
+ const {firstName, lastName, age, job} = person1;
 
-
-/*
-class Person{
-
-    constructor(firstName, lastName, age){
-        this.firstName = firstName;
-        this.lastname = lastName;
-        this.age = age;
-    }
-
-    set firstName(newFirstName){
-
-
-        if(typeof newFirstName === "string" && newFirstName.length > 0){
-            this._firstName = newFirstName;
-        }
-else{
-    console.error("First name must be a non-emoty string");
-}
-    }
-
-      set lastName(newLastName){
-
-
-        if(typeof newLastName === "string" && newLastName.length > 0){
-            this._lastName = newLastName;
-        }
-else{
-    console.error("Last name must be a non-emoty string");
-}
-    
-
-}
-set a
-
-}
-const person = new Person(420,69, "pizza");
-
-console.log(person.firstName);
-console.log(person.lastName);
-console.log(person.age);
-*/
+ console.log(firstName);
+ console.log(lastName);
+ console.log(age);
+ console.log(job);
