@@ -1,5 +1,7 @@
 /// element selctors
 
+const { Children } = require("react");
+
 /*
 const myHeading = document.getElementById("my-heading");
 myHeading.style.backgroundColor = "yellow";
@@ -70,3 +72,37 @@ foods.forEach(food => {
 });
 */
 
+//dom navigation
+
+/* firstelement child
+const ulElements = document.querySelectorAll("ul");
+
+ulElements.forEach(ulElement => {
+    const firstChild = ulElement.firstElementChild;
+    firstChild.style.backgroundColor = "yellow";
+});
+*/
+
+// lastelementchild
+
+/*
+const element = document.getElementById("desserts");
+const lastChild = element.lastElementChild;
+lastChild.style.backgroundColor = "yellow"
+*/
+
+/*
+const element = document.getElementById("apple");
+const nextSibling = element.nextElementSibling;
+nextSibling.computedStyleMap.backgroundColor = "yellow";
+*/
+
+// children
+
+
+cosnt element = document.getElementById("fruits");
+const children = element.children;
+
+Array.from(Children).forEach(child => {
+    child.style.backgroundColor = "yellow";
+    )};
