@@ -1,26 +1,72 @@
-// create element
-
-const newH1 =document.createElement("h1");
-
-//step 2 addd attributes properties
-
-newH1.textContent = "I like pizza!";
-newH1.id = "myH1";
-newH1.style.color = "tomato";
-newH1.style.textAlign = "center";
-
-
-
-//step 3 append element to dom
+//event listener
 /*
-document.body.append(newH1);
+const myBox = document.getElementById("myBox");
+const myButton = document.getElementById("myButton");
+
+
+/*
+   
+
+myButton.addEventListener("click", event => {
+     myBox.style.backgroundColor = "tomato";
+    myBox.textContent = "OUCH!";
+})
+
+myButton.addEventListener("mouseover", event => {
+    myBox.style.backgroundColor = "yellow";
+    myBox.textContent = "DONT DO IT!";
+})
+
+myButton.addEventListener("mouseout", event => {
+myBox.style.backgroundColor = "lightgreen";
+    myBoxtextContent = "CLICK ME!";
+    
+});
 */
-//document.body.prepend(newH1);
-//document.getElementById("box1").append(newH1);
-document.getElementById("box1").prepend(newH1);
 
-const box2 = document.getElementById("box2");
-document.body.insertBefore(newH1, currentElement)
+//eventListener keyevent
+
+/*
+const myBox = document.getElementById("myBox")
 
 
-//remove html element
+document.addEventListener("keydown", event => {
+    myBox.textContent = "Click Me";
+    myBox.style.backgroundColor = "tomato";
+});
+
+document.addEventListener("keyup", event => {
+    myBox.textContent = "Sui";
+    myBox.style.backgroundColor = "lightblue";
+});
+
+*/
+
+
+const myBox = document.getElementById("myBox")
+const moveAmount = 10;
+let x = 0;
+let y = 0;
+
+document.addEventListener("keydown", event => {
+    if(event.key.startsWith("Arrow")){
+
+        event.preventDefault();
+        switch(event.key){
+            case "ArrowUp":
+                y -= moveAmount;
+                break;
+                 case "ArrowDown":
+                y += moveAmount;
+                break;
+                 case "ArrowLeft":
+                x -= moveAmount;
+                break;
+                 case "ArrowRight":
+                x += moveAmount;
+                break;
+        }
+        myBox.style.top = `${y}px`
+        myBox.style.left = `${x}px`
+    }
+});
