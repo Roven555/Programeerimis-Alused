@@ -1,46 +1,52 @@
-//nodelist
-
+// classlist
 /*
-let buttons = document.querySelectorAll(".myButtons");
+const myButton = document.getElementById("myButton");
 
-
-console.log(buttons)
-
-// add hyml css properties
-
-buttons.forEach(button => {
-    button.style.backgroundColor = "green";
-    button.textContent += "l";
-})
-
-// event listener
-
-buttons.forEach(button => {
-    button.addEventListener("click", event => {
-        event.target.style.backgroundColor = "tomato";
-    })
-})
-    */
-/*
-let buttons = document.querySelectorAll(".myButtons");
-
-buttons.forEach(button => {
-    button.addEventListener("mouseover", event => {
-        event.target.style.backgroundColor = "hsl(205, 100%, 60%)";
-    });
+myButton.addEventListener("mouseover", event => {
+    event.target.classList.add("hover");
 });
 
-buttons.forEach(button => {
-    button.addEventListener("mouseout", event => {
-        event.target.style.backgroundColor = "hsl(205, 100%, 60%)";
-    });
+
+myButton.addEventListener("mouseout", event => {
+    event.target.classList.remove("hover");
 });
 */
 
-// add an element
+const myH1 = document.getElementById("myH1");
+const myButton = document.getElementById("myButton");
 
-let newButton = document.createElement("button"); //step 1
+myH1.classList.add("enabled")
+myButton.classList.add("enabled");
 
-newButton.textContent = "Button5"; //step 2
-newButton.classList = "myButtons";
-document.body.appendChild(newButton); //STEP 3
+const myButton = document.getElementById("myButton");
+
+myButton.classList.add("enabled");
+myH1.addEventListener("click", event => {
+
+if(event.target.classList.contains("disabled")){
+    event.target.textContent += "ss";
+
+}
+else{
+    event.target.classList.replace("enabled", "disabled");
+}
+
+
+    event.target.classList.replace("enabled", "disabled");
+});
+
+
+
+myButton.addEventListener("click", event => {
+
+if(event.target.classList.contains("disabled")){
+    event.target.textContent += "ss";
+
+}
+else{
+    event.target.classList.replace("enabled", "disabled");
+}
+
+
+    event.target.classList.replace("enabled", "disabled");
+});
