@@ -1,52 +1,41 @@
-// classlist
+// JSON
 /*
-const myButton = document.getElementById("myButton");
+const names = ["Spongebob", "Patrick", "Squidward", "Sandy"];
+const person = {
+    "name": "Spongebob",
+    "age": 30,
+    "isEmployed": true,
+    "hobbies": ["Jellyfishing", "Karate", "Cooking"]
+};
+const people = [{
+    [
+  {
+    "name": "Spongebob",
+    "age": 30,
+    "isEmployed": true
+  },
+  {
+    "name": "Patrick",
+    "age": 34,
+    "isEmployed": false
+  },
+  {
+    "name": "Squidward",
+    "age": 50,
+    "isEmployed": true
+  }
+]
 
-myButton.addEventListener("mouseover", event => {
-    event.target.classList.add("hover");
-});
+}]
 
+const jsonString = JSON.stringify(person);
 
-myButton.addEventListener("mouseout", event => {
-    event.target.classList.remove("hover");
-});
+console.log(people);
 */
 
-const myH1 = document.getElementById("myH1");
-const myButton = document.getElementById("myButton");
-
-myH1.classList.add("enabled")
-myButton.classList.add("enabled");
-
-const myButton = document.getElementById("myButton");
-
-myButton.classList.add("enabled");
-myH1.addEventListener("click", event => {
-
-if(event.target.classList.contains("disabled")){
-    event.target.textContent += "ss";
-
-}
-else{
-    event.target.classList.replace("enabled", "disabled");
-}
 
 
-    event.target.classList.replace("enabled", "disabled");
-});
-
-
-
-myButton.addEventListener("click", event => {
-
-if(event.target.classList.contains("disabled")){
-    event.target.textContent += "ss";
-
-}
-else{
-    event.target.classList.replace("enabled", "disabled");
-}
-
-
-    event.target.classList.replace("enabled", "disabled");
-});
+fetch("people.json")
+.then(response => response.json())
+.then(value => values.forEach(value => console.log(value.isEmployed)))
+.catch(error => console.error(error))
